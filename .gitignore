@@ -1,3 +1,4 @@
 build
 main
 linux-arm64.tar.gz
+libArenaAllocator.a
