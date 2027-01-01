@@ -42,6 +42,6 @@ $(LIB): $(LIBOBJ)
 	$(AR) rcs $@ $^
 
 package: $(LIB) $(HDRS)
-	tar -czvf $(PKG) $(HDRS) $(LIB)
+	tar -czvf $(PKG) $^
 
 .PHONY: all clean run valgrid format package 
