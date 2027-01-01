@@ -10,7 +10,10 @@ void arenaFree(Arena *arena);
 ```
 
 # Install 
-click [here](https://github.com/Antonino0704/ArenaAllocator/releases) for install
+Click [here](https://github.com/Antonino0704/ArenaAllocator/releases) for install
 
 # Build
-run `make run`
+Run `make run`
+
+## License
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
